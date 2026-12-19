@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,400;8..144,700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #f9a825;
+  --color-ink: #4e586e;
+  --color-heading: #373f51;
+  --color-surface: #f5f5f5;
+  --font-sans: "Roboto Flex", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+}
+
+section[id] {
+  scroll-margin-top: 6rem;
+}
