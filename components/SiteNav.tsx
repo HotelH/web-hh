@@ -9,12 +9,12 @@ const sections = [
 export default function SiteNav() {
   return (
     <nav aria-label="Navegación principal">
-      <ul className="flex flex-wrap items-center gap-2 text-sm text-ink sm:gap-4 sm:text-base">
+      <ul className="flex flex-wrap items-center gap-2 text-sm text-white/90 sm:gap-4 sm:text-base">
         {sections.map((section) => (
           <li key={section.href}>
             <a
               href={section.href}
-              className="inline-block rounded px-2 py-1 hover:bg-surface hover:text-accent"
+              className="inline-block rounded px-2 py-1 hover:bg-white/10 hover:text-accent"
             >
               {section.label}
             </a>
