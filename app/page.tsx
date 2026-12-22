@@ -1,13 +1,12 @@
 import ServiceAccordion from "@/components/ServiceAccordion";
 import PhotoGallery from "@/components/PhotoGallery";
 import ContactSection from "@/components/ContactSection";
+import UbicacionSection from "@/components/UbicacionSection";
 import Hero from "@/components/Hero";
 import { hotel } from "@/content/hotel";
 
 export default function Inicio() {
   const backLobby = hotel.gallery.find((image) => image.alt === "Back Lobby");
-  const mapQuery = encodeURIComponent(hotel.contact.address);
-  const mapSrc = `https://www.google.com/maps?q=${mapQuery}&output=embed`;
 
   return (
     <>
@@ -26,18 +25,7 @@ export default function Inicio() {
           </section>
         )}
 
-        <section aria-label="Ubicación" className="w-full bg-[#272320]">
-
-          <div className="h-[420px] w-full">
-            <iframe
-              title="Ubicación de Hotel Harbor en Google Maps"
-              src={mapSrc}
-              className="h-full w-full border-0"
-              referrerPolicy="no-referrer-when-downgrade"
-              allowFullScreen
-            />
-          </div>
-        </section>
+        <UbicacionSection />
 
         <section id="sobre-nosotros" className="mt-8 space-y-4 rounded-lg bg-[#F9A825] p-6 shadow-sm">
           <h2 className="text-2xl font-semibold text-[#2b2118]">Sobre nosotros</h2>
