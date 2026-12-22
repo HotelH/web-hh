@@ -1,13 +1,15 @@
 import ServiceList from "@/components/ServiceList";
 import PhotoGallery from "@/components/PhotoGallery";
 import ContactInfo from "@/components/ContactInfo";
+import Hero from "@/components/Hero";
 import { hotel } from "@/content/hotel";
 
 export default function Inicio() {
   return (
     <>
-      <section id="inicio" className="space-y-6 rounded-lg bg-white p-6 shadow-sm">
-        <h1 className="text-2xl font-semibold text-heading">Inicio</h1>
+      <Hero />
+
+      <section className="mt-8 space-y-6 rounded-lg bg-white p-6 shadow-sm">
         <p className="text-2xl font-semibold text-heading">{hotel.name}</p>
         <p className="text-xl text-ink">{hotel.tagline}</p>
         <p className="text-ink">{hotel.introduction}</p>

@@ -7,23 +7,25 @@ describe("Portada", () => {
     render(<Inicio />);
 
     const inicio = document.querySelector("#inicio") as HTMLElement;
-    expect(within(inicio).getByText("HotelHarbor.com")).toBeTruthy();
+    expect(within(inicio).getByRole("heading", { name: "Hotel Harbor" })).toBeTruthy();
+
+    expect(screen.getByText("HotelHarbor.com")).toBeTruthy();
     expect(
-      within(inicio).getByText("Calidad y asequibilidad en hospedaje")
+      screen.getByText("Calidad y asequibilidad en hospedaje")
     ).toBeTruthy();
     expect(
-      within(inicio).getByText(/nos especializamos en ofrecer alojamiento de calidad/)
-    ).toBeTruthy();
+      screen.getAllByText(/nos especializamos en ofrecer alojamiento de calidad/).length
+    ).toBeGreaterThan(0);
 
     for (const title of [
       "Habitaciones cómodas",
       "Desayuno buffet incluido",
       "Servicio de limpieza diario",
     ]) {
-      expect(within(inicio).getByText(title)).toBeTruthy();
+      expect(screen.getAllByText(title).length).toBeGreaterThan(0);
     }
 
-    const galleryLink = within(inicio).getByRole("link", {
+    const galleryLink = screen.getByRole("link", {
       name: /Descubre nuestro hotel/i,
     });
     expect(galleryLink.getAttribute("href")).toBe("#fotogaleria");

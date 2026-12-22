@@ -1,3 +1,6 @@
 node_modules/
 .next/
 test-results/
+tsconfig.tsbuildinfo
+
+hotelharbor-net9.webnode.page_*
