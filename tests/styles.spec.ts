@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 
-test("aplica la paleta y la tipografia del sitio de referencia", async ({
+test("applies the reference site's palette and typography", async ({
   page,
 }) => {
   await page.goto("/");

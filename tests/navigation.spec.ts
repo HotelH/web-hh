@@ -9,7 +9,7 @@ const sections = [
 ];
 
 for (const section of sections) {
-  test(`se desplaza a ${section.label} y vuelve al inicio`, async ({ page }) => {
+  test(`scrolls to ${section.label} and back to the top`, async ({ page }) => {
     await page.goto("/");
     const nav = page.getByRole("navigation", { name: "Navegación principal" });
     await nav.getByRole("link", { name: section.label, exact: true }).click();
@@ -21,7 +21,7 @@ for (const section of sections) {
   });
 }
 
-test("mantiene visibles los cinco enlaces de navegación", async ({ page }) => {
+test("keeps all five navigation links visible", async ({ page }) => {
   await page.goto("/");
   const nav = page.getByRole("navigation", { name: "Navegación principal" });
   for (const section of sections) {
