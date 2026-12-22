@@ -22,24 +22,17 @@ export default function Inicio() {
           >
             <div className="absolute inset-0 bg-black/25" />
             <div className="relative flex min-h-[60vh] items-end justify-center px-4 py-10">
-              <p className="rounded bg-black/35 px-6 py-3 text-center text-2xl font-light tracking-wide text-white sm:text-3xl">
-                Hotel Harbor · Córdoba
-              </p>
             </div>
           </section>
         )}
 
         <section aria-label="Ubicación" className="w-full bg-[#272320]">
-          <div className="mx-auto max-w-6xl px-4 py-8">
-            <h2 className="text-2xl font-semibold text-white">Dónde estamos</h2>
-            <p className="mt-2 text-white/80">{hotel.contact.address}</p>
-          </div>
+
           <div className="h-[420px] w-full">
             <iframe
               title="Ubicación de Hotel Harbor en Google Maps"
               src={mapSrc}
               className="h-full w-full border-0"
-              loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               allowFullScreen
             />
@@ -60,7 +53,7 @@ export default function Inicio() {
 
         <section id="servicios" className="mt-8 space-y-5 rounded-lg bg-[#F9A825] p-8 shadow-sm">
           <h2 className="text-3xl font-semibold text-[#2b2118]">Servicios</h2>
-          <p className="text-base text-[#2b2118]">Pasa el mouse sobre cada opción para ver los detalles.</p>
+
           <ServiceAccordion services={hotel.services} />
         </section>
 
