@@ -14,7 +14,7 @@ export default function RootLayout({
     <html lang="es">
       <body className="min-h-screen bg-surface font-sans text-ink">
         <SiteHeader />
-        <main className="mx-auto max-w-6xl px-4 py-6">{children}</main>
+        <main>{children}</main>
       </body>
     </html>
   );
