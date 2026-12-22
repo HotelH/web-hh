@@ -1,4 +1,4 @@
-import ServiceList from "@/components/ServiceList";
+import ServiceAccordion from "@/components/ServiceAccordion";
 import PhotoGallery from "@/components/PhotoGallery";
 import ContactSection from "@/components/ContactSection";
 import Hero from "@/components/Hero";
@@ -6,7 +6,6 @@ import { hotel } from "@/content/hotel";
 
 export default function Inicio() {
   const backLobby = hotel.gallery.find((image) => image.alt === "Back Lobby");
-  const galleryImages = hotel.gallery.filter((image) => image.alt !== "Back Lobby");
   const mapQuery = encodeURIComponent(hotel.contact.address);
   const mapSrc = `https://www.google.com/maps?q=${mapQuery}&output=embed`;
 
@@ -15,11 +14,10 @@ export default function Inicio() {
       <div className="mx-auto max-w-6xl px-4 py-6">
         <Hero />
 
-
         {backLobby && (
           <section
             aria-label="Vista del hotel"
-            className="relative min-h-[60vh] w-full bg-cover bg-center bg-fixed"
+            className="relative mx-auto my-8 min-h-[60vh] bg-cover bg-center bg-fixed"
             style={{ backgroundImage: `url("${backLobby.src}")` }}
           >
             <div className="absolute inset-0 bg-black/25" />
@@ -47,39 +45,30 @@ export default function Inicio() {
             />
           </div>
         </section>
-        <section className="mt-8 space-y-6 rounded-lg bg-white p-6 shadow-sm">
-          <p className="text-2xl font-semibold text-heading">{hotel.name}</p>
-          <p className="text-xl text-ink">{hotel.tagline}</p>
-          <p className="text-ink">{hotel.introduction}</p>
-          <h2 className="text-xl font-semibold text-heading">Servicios destacados</h2>
-          <ServiceList services={hotel.services} />
+
+        <section id="sobre-nosotros" className="mt-8 space-y-4 rounded-lg bg-[#F9A825] p-6 shadow-sm">
+          <h2 className="text-2xl font-semibold text-[#2b2118]">Sobre nosotros</h2>
+          <p className="text-xl text-[#2b2118]">{hotel.tagline}</p>
+          <p className="text-[#2b2118]">{hotel.introduction}</p>
           <a
             href="#fotogaleria"
-            className="inline-block rounded bg-accent px-4 py-2 font-semibold text-white hover:brightness-95"
+            className="inline-block rounded bg-[#272320] px-4 py-2 font-semibold text-white hover:brightness-110"
           >
             Descubre nuestro hotel
           </a>
         </section>
 
-        <section id="sobre-nosotros" className="mt-8 space-y-4 rounded-lg bg-white p-6 shadow-sm">
-          <h2 className="text-2xl font-semibold text-heading">Sobre nosotros</h2>
-          <p className="text-ink">{hotel.introduction}</p>
+        <section id="servicios" className="mt-8 space-y-5 rounded-lg bg-[#F9A825] p-8 shadow-sm">
+          <h2 className="text-3xl font-semibold text-[#2b2118]">Servicios</h2>
+          <p className="text-base text-[#2b2118]">Pasa el mouse sobre cada opción para ver los detalles.</p>
+          <ServiceAccordion services={hotel.services} />
         </section>
 
-        <section id="servicios" className="mt-8 space-y-4 rounded-lg bg-white p-6 shadow-sm">
-          <h2 className="text-2xl font-semibold text-heading">Servicios</h2>
-          <ServiceList services={hotel.services} />
-        </section>
-
-        <section id="fotogaleria" className="mt-8 space-y-4 rounded-lg bg-white p-6 shadow-sm">
-          <h2 className="text-2xl font-semibold text-heading">Fotogalería</h2>
-          <p className="text-ink">Conoce nuestras habitaciones y instalaciones.</p>
-          <PhotoGallery images={galleryImages} />
+        <section id="fotogaleria" aria-label="Fotogalería" className="mt-8">
+          <PhotoGallery images={hotel.gallery} />
         </section>
       </div>
-         <ContactSection />
-
-
+      <ContactSection />
     </>
   );
 }

@@ -2,22 +2,22 @@ export const hotel = {
   name: "HotelHarbor.com",
   tagline: "Calidad y asequibilidad en hospedaje",
   introduction:
-    "En HotelHarbor.net, nos especializamos en ofrecer alojamiento de calidad a precios accesibles en la hermosa ciudad de Córdoba, Argentina. Nuestro compromiso es brindar un servicio excepcional y hacer que tu estadía sea cómoda y agradable. ¡Reserva ahora y disfruta de una experiencia inolvidable en HotelHarbor.net!",
+    "Somos un hotel por turnos en el centro de Córdoba: habitaciones con aire acondicionado, baño privado, cambio de sábanas y limpieza frecuente. También ofrecemos estadías para quienes necesitan pernoctar, con habitaciones de mejor aspecto y desayuno incorporado, aunque no es nuestro funcionamiento principal. Contamos con limpieza diaria y atención 24 hs.",
   services: [
     {
       title: "Habitaciones cómodas",
       description:
-        "Las habitaciones cómodas son espacios diseñados para brindar un ambiente acogedor y relajante a sus huéspedes. Estas habitaciones suelen contar con muebles y decoraciones cuidadosamente seleccionados para crear un ambiente armonioso y tranquilo. Además, suelen contar con comodidades como amplias camas, ropa de cama suave y confortable, iluminación adecuada, y una decoración que invita",
+        "Nuestras habitaciones están pensadas para ofrecer un espacio tranquilo, cómodo y acogedor, ideal tanto para un descanso por turnos como para una estadía más larga. Cuentan con camas confortables, ropa de cama fresca y una iluminación agradable para que puedas relajarte. Además, disponemos de opciones equipadas con aire acondicionado y otras con ventilador, adaptándonos a lo que necesites en cada momento.",
     },
     {
-      title: "Desayuno buffet incluido",
+      title: "Desayuno incluido",
       description:
-        "El desayuno incluido es una opción que ofrecen muchos hoteles y alojamientos, donde los huéspedes pueden disfrutar de una variedad de alimentos típicos de un desayuno europeo. Esto incluye una selección de panes, croissants, mermeladas, quesos, embutidos, frutas y bebidas como café, té o jugo. Es una opción ideal para aquellos que desean comenzar con toda la energía",
+        "Para quienes nos eligen en modalidad estadía, el desayuno está incluido. Es una opción pensada para que puedas arrancar el día sin apuros y con energía, con una propuesta clásica y rica para acompañar tus mañanas en el hotel de forma cómoda y relajada.",
     },
     {
-      title: "Servicio de limpieza diario",
+      title: "Servicio de limpieza frecuente y diario",
       description:
-        "El servicio de limpieza diario consiste en la realización de tareas de limpieza y mantenimiento en diferentes espacios de forma regular y constante. Este servicio abarca desde la limpieza de superficies y mobiliario hasta el vaciado de basura y la reposición de suministros básicos, como papel higiénico y jabón. El objetivo principal de este servicio es mantener al huésped cómodo y relajado",
+        "Cuidamos cada detalle para que siempre te encuentres con un ambiente fresco, ordenado e impecable. Realizamos tareas de limpieza y desinfección de manera frecuente entre cada turno, y un servicio diario en las estadías que incluye el repaso de superficies, renovación de elementos y reposición de artículos básicos para tu total tranquilidad.",
     },
   ],
   gallery: [
