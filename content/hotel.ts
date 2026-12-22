@@ -1,8 +1,8 @@
 export const hotel = {
   name: "HotelHarbor.com",
   tagline: "Calidad y asequibilidad en hospedaje",
-  introduction:
-    "Somos un hotel por turnos en el centro de Córdoba: habitaciones con aire acondicionado, baño privado, cambio de sábanas y limpieza frecuente. También ofrecemos estadías para quienes necesitan pernoctar, con habitaciones de mejor aspecto y desayuno incorporado, aunque no es nuestro funcionamiento principal. Contamos con limpieza diaria y atención 24 hs.",
+  aboutMessage:
+    "En el corazón de Córdoba, te ofrecemos un ambiente agradable y bien cuidado para que disfrutes de un buen descanso a un precio accesible",
   services: [
     {
       title: "Habitaciones cómodas",

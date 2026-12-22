@@ -16,12 +16,12 @@ export default function Home() {
         <section id="sobre-nosotros" className="mt-8 space-y-4 rounded-lg bg-[#F9A825] p-6 shadow-sm">
           <h2 className="text-2xl font-semibold text-[#2b2118]">Sobre nosotros</h2>
           <p className="text-xl text-[#2b2118]">{hotel.tagline}</p>
-          <p className="text-[#2b2118]">{hotel.introduction}</p>
+          <p className="text-[#2b2118]">{hotel.aboutMessage}</p>
           <a
             href="#fotogaleria"
             className="inline-block rounded bg-[#272320] px-4 py-2 font-semibold text-white hover:brightness-110"
           >
-            Descubre nuestro hotel
+            Descubre nuestro Hotel
           </a>
         </section>
 
@@ -44,7 +44,6 @@ export default function Home() {
 
         <section id="servicios" className="mt-8 space-y-5 rounded-lg bg-[#F9A825] p-8 shadow-sm">
           <h2 className="text-3xl font-semibold text-[#2b2118]">Servicios</h2>
-          <p className="text-base text-[#2b2118]">Pasa el mouse sobre cada opción para ver los detalles.</p>
           <ServiceAccordion services={hotel.services} />
         </section>
 
